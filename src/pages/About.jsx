@@ -88,7 +88,6 @@ const About = () => {
                 {letter === ' ' ? '\u00A0' : letter}
               </span>
             ))}
-            <span className="cursor">|</span>
           </h1>
           <p className="animated-intro">
             {introDisplay}
