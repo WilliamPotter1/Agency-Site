@@ -6,7 +6,10 @@ const Header = () => {
     <header className="header">
       <div className="container">
         <Link to="/" className="logo">
-          Agency
+          <div className="logo-mark-wrapper">
+            <img src="/images/mark.png" alt="Zorp" className="logo-mark" />
+          </div>
+          <span className="logo-name">Zorp</span>
         </Link>
         <nav className="nav">
           <Link to="/" className="nav-link">Home</Link>
